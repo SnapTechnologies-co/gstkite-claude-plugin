@@ -1,0 +1,8 @@
+{
+  "name": "gstkite",
+  "description": "GSTkite by Snap Technologies: GST invoices, ITC matching and return drafts with AI.",
+  "owner": { "name": "Snap Technologies" },
+  "plugins": [
+    { "name": "gstkite", "source": "./plugin", "description": "GST invoices, ITC matching against GSTR-2B, and GSTR-1 and GSTR-3B drafts. Never files anything." }
+  ]
+}

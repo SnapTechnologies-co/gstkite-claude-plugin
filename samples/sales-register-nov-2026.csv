@@ -1,0 +1,11 @@
+Invoice Date,Invoice Number,Invoice Status,Customer Name,GSTIN,Place of Supply,Supply Type,Item Name,HSN/SAC,Quantity,Unit,GST Rate %,Taxable Value,IGST,CGST,SGST,Cess,Original Invoice No,Document Type
+2026-11-02,SV/26-27/101,Sent,Prestige Line Builders LLP,29AAQFP2233N1ZN,Karnataka,Taxable,FR copper cable 2.5 sq mm,85444999,50,ROL,18,50000,0,4500.0,4500.0,0,,Invoice
+2026-11-02,SV/26-27/101,Sent,Prestige Line Builders LLP,29AAQFP2233N1ZN,Karnataka,Taxable,Modular switches,85365090,300,NOS,18,30000,0,2700.0,2700.0,0,,Invoice
+2026-11-04,SV/26-27/102,Sent,Coastal Stay Hotels Pvt Ltd,30AACCC4567P1ZG,Goa,Taxable,LED panel lights,94054290,120,NOS,18,60000,10800.0,0,0,0,,Invoice
+2026-11-06,SV/26-27/103,Sent,Cash Sale,,Karnataka,Taxable,Ceiling fan,84145120,4,NOS,18,12000,0,1080.0,1080.0,0,,Invoice
+2026-11-09,SV/26-27/104,Sent,Thomas Varghese,,Kerala,Taxable,Inverter and battery set,85044090,3,NOS,18,150000,27000.0,0,0,0,,Invoice
+2026-11-12,SV/26-27/105,Sent,Meena Rajan,,Tamil Nadu,Taxable,LED bulbs,85395000,200,NOS,18,20000,3600.0,0,0,0,,Invoice
+2026-11-14,SV/26-27/106,Sent,Gulf Power Trading LLC,,Other Country,Export without payment (LUT),Distribution boards,85371000,40,NOS,18,300000,0,0,0,0,,Invoice
+2026-11-18,SV/26-27/107,Void,Cash Sale,,Karnataka,Taxable,Extension board,85366990,2,NOS,18,1600,0,144.0,144.0,0,,Invoice
+2026-11-20,SV/26-27/108,Sent,Prestige Line Builders LLP,29AAQFP2233N1ZN,Karnataka,Taxable,Electrical wiring service,995461,1,OTH,18,25000,0,2250.0,2250.0,0,,Invoice
+2026-11-25,CN/26-27/007,Sent,Prestige Line Builders LLP,29AAQFP2233N1ZN,Karnataka,Taxable,Modular switches returned,85365090,50,NOS,18,5000,0,450.0,450.0,0,SV/26-27/101,Credit Note

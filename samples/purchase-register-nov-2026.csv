@@ -1,0 +1,18 @@
+Shree Veda Electricals
+Purchase Register
+1-Nov-2026 to 30-Nov-2026
+
+Date,Particulars,Voucher No.,Supplier Invoice No.,Supplier Invoice Date,GSTIN/UIN,Voucher Type,Eligibility for ITC,Purchase Type,Reverse Charge,Taxable Value,Integrated Tax Amount,Central Tax Amount,State Tax Amount,Cess Amount,Invoice Value
+03-11-2026,Deccan Cables Pvt Ltd,1,DC/1123,03-11-2026,29AADCD5678F1ZC,Purchase,Inputs,,No,120000,0,10800.0,10800.0,0,141600.0
+05-11-2026,Bharat Switchgear Co,2,BSC-0457,05-11-2026,27AAFFB2345C1ZY,Purchase,Inputs,,No,85000,15300.0,0,0,0,100300.0
+08-11-2026,Lakshmi Lighting Traders,3,LLT/2026/88,08-11-2026,29AAKFL7788Q1ZX,Purchase,Inputs,,No,42000,0,3780.0,3780.0,0,49560.0
+10-11-2026,Konark Packaging,4,KP-311,10-11-2026,21AAGFK3344M1ZE,Purchase,Inputs,,No,15000,2700.0,0,0,0,17700.0
+12-11-2026,Shenzhen Bright Components,5,4567890,12-11-2026,,Purchase,Inputs,Import of goods,No,200000,36000.0,0,0,0,236000.0
+15-11-2026,Sai Ram Electrical Stores,6,CN-12,15-11-2026,29ABCFS9012D1ZA,Credit Note,Inputs,,No,5000,0,450.0,450.0,0,5900.0
+20-11-2026,Metro Courier Services,7,MCS/9921,20-11-2026,29AAJFM4455R1ZD,Purchase,Inputs,Services,No,3000,0,270.0,270.0,0,3540.0
+21-11-2026,Udupi Caterers,8,UC/2210,21-11-2026,29AAEFU6677H1ZJ,Purchase,Ineligible,Services,No,8000,0,200.0,200.0,0,8400.0
+22-11-2026,Ravi Transport,9,RT-77,22-11-2026,,Purchase,Inputs,URD RCM,Yes,10000,0,250.0,250.0,0,10000
+24-11-2026,Nagarajan Legal Associates,10,LA/45,24-11-2026,29AAMFN1122B1ZO,Purchase,Inputs,Services,Yes,20000,0,1800.0,1800.0,0,20000
+26-11-2026,Sunrise Electronics,11,SE/778,26-11-2026,33AAPFS3344E1Z9,Purchase,Inputs,,No,20000,3600.0,0,0,0,23600.0
+28-11-2026,Nandi Dairy,12,ND-501,28-11-2026,,Purchase,Inputs,Exempt,No,1200,0,0.0,0.0,0,1200.0
+,Grand Total,,,,,,,,,529200,57600.0,17550.0,17550.0,0,617800.0
