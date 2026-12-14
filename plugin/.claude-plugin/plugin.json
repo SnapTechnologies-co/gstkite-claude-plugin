@@ -24,5 +24,10 @@
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://gstkite.com/privacy",
   "repository": "https://github.com/SnapTechnologies-co/gstkite-claude-plugin",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": {
+    "gstkite": {
+      "type": "http",
+      "url": "https://gstkite.com/mcp"
+    }
+  }
 }

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "gstkite": {
-      "type": "http",
-      "url": "https://gstkite.com/mcp"
-    }
-  }
-}
