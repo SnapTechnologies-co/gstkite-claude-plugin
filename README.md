@@ -21,9 +21,17 @@ Website: https://gstkite.com · Privacy: https://gstkite.com/privacy · Terms: h
 | `draft_gstr1` | B2B, B2CL, B2CS, exports, CDNR, CDNUR, nil/exempt, HSN (Table 12), documents issued (Table 13), portal-style JSON |
 | `draft_gstr3b` | Tables 3.1, 3.2, 4, 5, 5.1 and 6.1 with credit set-off in the Rule 88A order |
 | `due_dates` | GSTR-1, IFF, GSTR-3B, PMT-06, GSTR-9 |
+| `make_credit_debit_note` | Credit or debit note against a GSTkite invoice (Rule 53): original number and date, reason, same place of supply and rates; stops credit beyond what is left and credit notes past the section 34 time limit; flows into GSTR-1 |
+| `draft_einvoice` | E-invoice (IRN) request JSON in the NIC schema 1.1 for an invoice or note, checked for document number, PIN codes, HSN digits, totals and the 30-day reporting limit; optional e-way bill details |
+| `draft_eway_bill` | E-way bill JSON (Part A and B) with the ₹50,000 rule, validity by distance and the Part B exemption up to 50 km within the state |
+| `suggest_hsn` | HSN or SAC code and GST rate (from 22 Sep 2025) for a description, or a code lookup, from a short list of common items; always a suggestion to check |
+| `draft_supplier_reminders` | Email and WhatsApp reminder drafts per supplier from the ITC match, biggest ITC at risk first, with the section 16(4) claim date; sends nothing |
+| `work_out_tds_tcs` | GST TDS under section 51 (2% above ₹2.5 lakh contracts) and marketplace GST TCS under section 52 (0.5%, 1% before 10 Jul 2024) with a check against the TCS shown |
+| `late_fee_interest` | Late fee for GSTR-1, GSTR-3B, GSTR-7 and GSTR-9 by turnover band and nil returns, and 18% interest on tax paid late in cash or ITC wrongly used |
+| `draft_gstr9` | GSTR-9 tables 4, 5, 6, 8, 9 and 17 for a financial year, with missing months, GSTR-9C and the due date flagged |
 | `delete_uploads` | Deletes uploaded registers or GSTR-2B |
 
-The plugin also has four skills: monthly GST close, ITC reconciliation, make an invoice, and check GSTINs.
+The plugin also has eight skills: monthly GST close, ITC reconciliation, make an invoice, check GSTINs, credit and debit notes, e-invoice and e-way bill, annual return, and GST TDS and TCS.
 
 ## Account needed
 
@@ -40,7 +48,7 @@ This repository holds the plugin (connection settings, skills and logo) and samp
 /plugin install gstkite@gstkite
 ```
 
-The plugin connects to the GSTkite server and adds the four skills. Run `/mcp` and choose GSTkite to sign in with your GSTkite account.
+The plugin connects to the GSTkite server and adds the eight skills. Run `/mcp` and choose GSTkite to sign in with your GSTkite account.
 
 To add only the connector, without the skills:
 

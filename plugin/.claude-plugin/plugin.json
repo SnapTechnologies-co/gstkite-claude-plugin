@@ -1,8 +1,8 @@
 {
   "name": "gstkite",
   "displayName": "GSTkite",
-  "version": "0.1.0",
-  "description": "GST work for Indian businesses from the files you upload: tax invoices, ITC matching against GSTR-2B, GSTR-1 and GSTR-3B drafts, GSTIN checks and due dates. GSTkite never files a return; you or your CA review and file on the GST portal.",
+  "version": "0.2.0",
+  "description": "GST work for Indian businesses from the files you upload: tax invoices, credit and debit notes, e-invoice and e-way bill drafts, ITC matching against GSTR-2B with supplier reminder drafts, GSTR-1, GSTR-3B and GSTR-9 drafts, GST TDS and TCS, late fee and interest, HSN code suggestions, GSTIN checks and due dates. GSTkite never files a return; you or your CA review and file on the GST portal.",
   "author": {
     "name": "Snap Technologies",
     "url": "https://gstkite.com"
@@ -14,8 +14,12 @@
     "gstr-1",
     "gstr-3b",
     "gstr-2b",
+    "gstr-9",
     "itc",
     "invoice",
+    "e-invoice",
+    "e-way-bill",
+    "hsn",
     "gstin",
     "accounting",
     "tax"
