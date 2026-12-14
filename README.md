@@ -1,4 +1,4 @@
-<img src="plugin/assets/gstkite-logo-horizontal.svg" alt="GSTkite" width="320">
+![GSTkite](plugin/assets/gstkite-logo-horizontal.png)
 
 # GSTkite
 
