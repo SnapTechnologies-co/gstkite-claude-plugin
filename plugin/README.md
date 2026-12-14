@@ -1,5 +1,3 @@
-![GSTkite](assets/gstkite-logo-horizontal.png)
-
 # GSTkite
 
 GSTkite by [Snap Technologies](https://snaptechnologies.co) is an MCP connector and AI assistant plugin for GST work in India. It works from files the business uploads (sales and purchase registers, GSTR-2B) and prepares GST work for review.

@@ -1,4 +1,4 @@
-![GSTkite](plugin/assets/gstkite-logo-horizontal.png)
+![GSTkite](assets/gstkite-logo-horizontal.png)
 
 # GSTkite
 
