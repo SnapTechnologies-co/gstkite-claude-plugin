@@ -1,6 +1,6 @@
 ---
-name: itc-reconciliation
-description: Reconcile input tax credit in the purchase register with GSTR-2B using GSTkite. Use when the user asks about ITC mismatch, missing invoices in GSTR-2B, supplier follow-ups or how much credit they can claim.
+name: "itc-reconciliation"
+description: "Reconcile input tax credit in the purchase register with GSTR-2B using GSTkite. Use when the user asks about ITC mismatch, missing invoices in GSTR-2B, supplier follow-ups or how much credit they can claim."
 ---
 
 # ITC reconciliation with GSTkite

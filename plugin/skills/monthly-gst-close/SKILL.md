@@ -1,6 +1,6 @@
 ---
-name: monthly-gst-close
-description: Prepare a month's (or quarter's) GST returns with GSTkite: sales and purchase registers, GSTR-2B, ITC matching, and GSTR-1 and GSTR-3B drafts. Use when the user asks to prepare, draft or check GSTR-1, GSTR-3B or their monthly GST.
+name: "monthly-gst-close"
+description: "Prepare a month's (or quarter's) GST returns with GSTkite: sales and purchase registers, GSTR-2B, ITC matching, and GSTR-1 and GSTR-3B drafts. Use when the user asks to prepare, draft or check GSTR-1, GSTR-3B or their monthly GST."
 ---
 
 # Monthly GST close with GSTkite

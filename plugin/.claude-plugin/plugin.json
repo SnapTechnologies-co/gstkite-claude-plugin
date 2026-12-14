@@ -21,7 +21,7 @@
     "tax"
   ],
   "homepage": "https://gstkite.com",
-  "icon": "assets/gstkite-app-icon.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://gstkite.com/privacy",
   "repository": "https://github.com/SnapTechnologies-co/gstkite-claude-plugin",
   "mcpServers": "./.mcp.json"

@@ -1,6 +1,6 @@
 ---
-name: make-invoice
-description: Make a GST tax invoice, bill of supply or export invoice with GSTkite. Use when the user asks to raise, create or make an invoice or bill for a customer.
+name: "make-invoice"
+description: "Make a GST tax invoice, bill of supply or export invoice with GSTkite. Use when the user asks to raise, create or make an invoice or bill for a customer."
 ---
 
 # Make a GST invoice with GSTkite

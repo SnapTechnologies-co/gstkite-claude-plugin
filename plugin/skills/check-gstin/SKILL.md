@@ -1,6 +1,6 @@
 ---
-name: check-gstin
-description: Check whether GSTINs are valid with GSTkite. Use when the user asks to verify, validate or check a GSTIN or a list of customer or supplier GSTINs.
+name: "check-gstin"
+description: "Check whether GSTINs are valid with GSTkite. Use when the user asks to verify, validate or check a GSTIN or a list of customer or supplier GSTINs."
 ---
 
 # Check GSTINs with GSTkite
