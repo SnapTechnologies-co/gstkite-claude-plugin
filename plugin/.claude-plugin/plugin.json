@@ -20,5 +20,8 @@
     "accounting",
     "tax"
   ],
-  "homepage": "https://gstkite.com"
+  "homepage": "https://gstkite.com",
+  "icon": "assets/gstkite-app-icon.png",
+  "privacyPolicyUrl": "https://gstkite.com/privacy",
+  "repository": "https://github.com/SnapTechnologies-co/gstkite-claude-plugin"
 }
