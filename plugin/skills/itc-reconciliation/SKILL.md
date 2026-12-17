@@ -5,7 +5,7 @@ description: "Reconcile input tax credit in the purchase register with GSTR-2B u
 
 # ITC reconciliation with GSTkite
 
-1. Call `get_business_profile`; set one up first if there is none.
+1. Call `get_business_profile`; set one up first if there is none. If the account has more than one business, check with the user which one this is for and use `switch_business` (or pass `business`).
 2. Ask for the purchase register and the GSTR-2B for the period, and import them with `import_purchases` and `import_gstr2b`. Report anything listed under "Things to check".
 3. Call `match_itc`. Summarise in this order:
    - ITC at risk, in rupees, and the documents behind it.

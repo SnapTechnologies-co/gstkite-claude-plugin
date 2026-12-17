@@ -7,7 +7,7 @@ description: "Prepare a month's (or quarter's) GST returns with GSTkite: sales a
 
 GSTkite prepares drafts only. It never files, uploads to the GST portal or pays tax. Say so once, plainly, and never imply a return was filed.
 
-1. **Check the setup.** Call `get_business_profile`. If there is no profile, ask for the GSTIN, legal name, address, last year's turnover and filing frequency, then call `set_business_profile`.
+1. **Check the setup.** Call `get_business_profile`. If there is no profile, ask for the GSTIN, legal name, address, last year's turnover and filing frequency, then call `set_business_profile`. If the account has more than one business, check which one this close is for and use `switch_business`.
 2. **Get the files.** Ask for the period, then for the sales register, the purchase register (exports from Tally, Zoho Books, Vyapar, Busy or Excel) and the GSTR-2B JSON downloaded from the GST portal. Send CSV and JSON as `text`, `.xlsx` as `base64`. Call `import_sales`, `import_purchases` and `import_gstr2b`.
 3. **Show what was read.** For each import, tell the user the columns used and every "Things to check" line. Don't fix their data silently; ask.
 4. **Match ITC.** Call `match_itc`. Lead with the ITC at risk and the suppliers behind it. Offer reminder drafts with `draft_supplier_reminders`, but send nothing to suppliers yourself.

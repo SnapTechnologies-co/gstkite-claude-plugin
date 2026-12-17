@@ -7,7 +7,7 @@ description: "Draft the GSTR-9 annual return for a financial year with GSTkite. 
 
 GSTkite drafts GSTR-9 for review. It never files it. Say plainly that a CA should check it.
 
-1. Call `get_business_profile`; set one up first if there is none.
+1. Call `get_business_profile`; set one up first if there is none. If the account has more than one business, check with the user which one this is for and use `switch_business` (or pass `business`).
 2. Ask for the financial year, and for the year's sales register and purchase register (all twelve months). Import them with `import_sales` and `import_purchases`. Invoices made with GSTkite are added automatically.
 3. Ask for figures from the filed GSTR-3Bs if the user has them: total ITC taken (for table 6A), and tax paid in cash and through ITC (for table 9). Ask for the ITC the portal shows in table 8A.
 4. Call `draft_gstr9` with the year and those figures.
