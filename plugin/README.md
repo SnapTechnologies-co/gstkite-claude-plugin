@@ -21,6 +21,18 @@ The plugin adds eight skills (monthly GST close, ITC reconciliation, make an inv
 
 GSTkite never files a return, uploads anything to the GST portal, pays tax or sends anything to suppliers or buyers. Every draft is for review: the business or its CA checks it and files it on the GST portal themselves.
 
+## What it can change or delete
+
+GSTkite keeps your work in your GSTkite account, and some of its tools change or delete what is stored there. They do this only when you ask for it:
+
+- Saves and updates your business profile, adds another business to your account, and switches which of your businesses it works on.
+- Saves the invoices, credit notes and debit notes it makes, and stores the sales register, purchase register and GSTR-2B you upload. A new upload replaces your earlier upload of the same kind.
+- Deletes uploaded sales registers, purchase registers or GSTR-2B data when you ask.
+- Deletes one invoice, credit note or debit note for good, only after you type its number again to confirm.
+- Removes a business from your account and deletes its profile, uploads and invoices for good, only after you type its GSTIN again to confirm.
+
+Deleted data can't be brought back. GSTkite doesn't send emails or messages, publish anything, take payments or change who can use your account.
+
 ## Account and privacy
 
 A GSTkite account is needed. Sign up at [gstkite.com](https://gstkite.com) and sign in when GSTkite first connects. The files and details you share with GSTkite are handled under the [GSTkite privacy policy](https://gstkite.com/privacy) and the [terms of use](https://gstkite.com/terms).
