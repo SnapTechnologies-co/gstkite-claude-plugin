@@ -1,8 +1,8 @@
 {
   "name": "gstkite",
   "displayName": "GSTkite",
-  "version": "0.2.2",
-  "description": "GST work for Indian businesses from the files you upload: tax invoices, credit and debit notes, e-invoice and e-way bill drafts, ITC matching against GSTR-2B with supplier reminder drafts, GSTR-1, GSTR-3B and GSTR-9 drafts, GST TDS and TCS, late fee and interest, HSN code suggestions, GSTIN checks and due dates. It saves your business profile, uploads and invoices in your GSTkite account, and deletes uploads, an invoice or a whole business only when you ask and confirm. GSTkite never files a return, sends messages or takes payments; you or your CA review and file on the GST portal.",
+  "version": "0.3.0",
+  "description": "Billing and GST work for Indian businesses. Make bills and quotations from saved customers and items, record payments received, see who owes you, enter purchase bills and keep stock. Get credit and debit notes, e-invoice and e-way bill drafts, ITC matching against GSTR-2B with supplier reminder drafts, GSTR-1, GSTR-3B and GSTR-9 drafts, GST TDS and TCS, late fee and interest, HSN code suggestions, GSTIN checks and due dates. It saves this work in your GSTkite account, makes a private link to a bill only when you ask, and deletes uploads, an invoice or a whole business only when you ask. GSTkite never files a return, sends messages or takes payments; you or your CA review and file on the GST portal.",
   "author": {
     "name": "Snap Technologies",
     "url": "https://gstkite.com"
@@ -17,6 +17,11 @@
     "gstr-9",
     "itc",
     "invoice",
+    "billing",
+    "quotation",
+    "payments",
+    "stock",
+    "inventory",
     "e-invoice",
     "e-way-bill",
     "hsn",

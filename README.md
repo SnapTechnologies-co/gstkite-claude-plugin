@@ -2,7 +2,7 @@
 
 # GSTkite
 
-GSTkite by [Snap Technologies](https://snaptechnologies.co) is an MCP connector and AI assistant plugin for GST work in India. It works from files the business uploads (sales and purchase registers, GSTR-2B) and prepares GST work for review.
+GSTkite by [Snap Technologies](https://snaptechnologies.co) is an MCP connector and AI assistant plugin for billing and GST work in India. It makes bills and quotations, records payments and keeps stock, and it prepares GST returns for review from those bills and from files the business uploads (sales and purchase registers, GSTR-2B).
 
 **GSTkite never files a return, uploads to the GST portal, pays tax or sends anything to anyone.** Every draft says so. The business or its CA reviews and files on the GST portal.
 
@@ -15,6 +15,15 @@ Website: https://gstkite.com · Privacy: https://gstkite.com/privacy · Terms: h
 | `set_business_profile`, `get_business_profile` | GSTIN, legal name, address, last year's turnover (AATO), monthly or quarterly (QRMP) filing, invoice prefix |
 | `check_gstin` | Offline check of up to 200 GSTINs: length, format, state code, PAN part, check digit. With `live`, also looks up name, status and registration date (counts toward your plan's monthly live checks) |
 | `make_invoice`, `list_invoices` | Rule 46 tax invoice, bill of supply or export/SEZ invoice; CGST+SGST/UTGST or IGST from place of supply; numbering per financial year; HTML and PDF |
+| `add_customer`, `list_customers` | Saves customers and suppliers with GSTIN, address, credit days and opening balance; lists them with what each customer owes |
+| `add_item`, `list_items` | Saves items and services with HSN or SAC, unit, GST rate, prices and barcode; can keep stock by godown and batch |
+| `make_bill`, `list_bills` | A numbered GST tax invoice for a saved customer from saved items, with the due date and stock worked out; lists bills as unpaid, overdue or paid |
+| `make_quote`, `list_quotes`, `convert_quote` | Quotations in their own number series, turned into a bill when the customer accepts |
+| `share_bill` | A private link to one bill or quotation, for the business to send itself; anyone with the link can see it until it expires (30 days by default) |
+| `record_payment`, `money_owed` | Notes money received against bills or as an advance; shows balances, overdue amounts, ages and a customer's ledger. Charges nobody |
+| `add_purchase_bill`, `list_purchase_bills` | Supplier bills entered one at a time: adds stock and counts in ITC matching and GSTR-3B |
+| `stock_report`, `adjust_stock` | Stock by godown and batch with low-stock and expiry flags; corrections and moves between godowns |
+| `billing_report` | Sales register, purchase register, item-wise sales, money owed by age, customer ledger and day summary, as a table and CSV |
 | `import_purchases`, `import_sales` | Registers from Tally, Zoho Books, Vyapar, Busy or Excel (CSV or xlsx); finds the header row and columns by name and reports what it used |
 | `import_gstr2b` | GSTR-2B JSON from the portal (B2B, B2BA, CDNR, CDNRA, ECO, ISD, IMPG, IMPGSEZ); Excel for B2B and CDNR only |
 | `match_itc` | Books vs GSTR-2B: matched, amount or date differences, probable matches, ITC not available, missing in 2B, missing in books; ITC at risk; supplier reminder drafts |
@@ -31,11 +40,11 @@ Website: https://gstkite.com · Privacy: https://gstkite.com/privacy · Terms: h
 | `draft_gstr9` | GSTR-9 tables 4, 5, 6, 8, 9 and 17 for a financial year, with missing months, GSTR-9C and the due date flagged |
 | `delete_uploads` | Deletes uploaded registers or GSTR-2B |
 
-The plugin also has eight skills: monthly GST close, ITC reconciliation, make an invoice, check GSTINs, credit and debit notes, e-invoice and e-way bill, annual return, and GST TDS and TCS.
+The plugin also has fourteen skills. For billing: make a bill, quotations, payments and dues, purchase bills, stock, and billing reports. For GST: monthly GST close, ITC reconciliation, make an invoice, check GSTINs, credit and debit notes, e-invoice and e-way bill, annual return, and GST TDS and TCS.
 
 ## Account needed
 
-GSTkite runs on Snap Technologies' hosted server at `https://gstkite.com/mcp`. To use the tools you need a GSTkite account: sign up at https://gstkite.com/signup, then sign in when your AI app asks the first time it connects. Your plan sets how many live GSTIN checks you get each month.
+GSTkite runs on Snap Technologies' hosted server at `https://gstkite.com/mcp`. To use the tools you need a GSTkite account: sign up at https://gstkite.com/signup, then sign in when your AI app asks the first time it connects. Your plan sets which tools you can use and how many live GSTIN checks, bills and new customers you get each month. Which billing tools you get depends on the plan; https://gstkite.com/pricing shows what each plan covers. The POS screen, payment links and staff logins are on the gstkite.com dashboard.
 
 This repository holds the plugin (connection settings, skills and logo) and sample files. It contains no server code.
 
@@ -48,7 +57,7 @@ This repository holds the plugin (connection settings, skills and logo) and samp
 /plugin install gstkite@gstkite
 ```
 
-The plugin connects to the GSTkite server and adds the eight skills. Run `/mcp` and choose GSTkite to sign in with your GSTkite account.
+The plugin connects to the GSTkite server and adds the fourteen skills. Run `/mcp` and choose GSTkite to sign in with your GSTkite account.
 
 To add only the connector, without the skills:
 

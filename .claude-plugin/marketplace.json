@@ -1,6 +1,6 @@
 {
   "name": "gstkite",
-  "description": "GSTkite by Snap Technologies: GST invoices, notes, e-invoice and e-way bill drafts, ITC matching and return drafts with AI.",
+  "description": "GSTkite by Snap Technologies: billing, quotations, payments received, stock, GST invoices, e-invoice and e-way bill drafts, ITC matching and return drafts with AI.",
   "owner": {
     "name": "Snap Technologies"
   },
@@ -8,7 +8,7 @@
     {
       "name": "gstkite",
       "source": "./plugin",
-      "description": "GST invoices, credit and debit notes, e-invoice and e-way bill drafts, ITC matching against GSTR-2B, and GSTR-1, GSTR-3B and GSTR-9 drafts. Never files anything."
+      "description": "Bills, quotations, payments received, purchase bills and stock, with GST invoices, credit and debit notes, e-invoice and e-way bill drafts, ITC matching against GSTR-2B, and GSTR-1, GSTR-3B and GSTR-9 drafts. Never files anything."
     }
   ]
 }

@@ -1,9 +1,11 @@
 ---
 name: "make-invoice"
-description: "Make a GST tax invoice, bill of supply or export invoice with GSTkite, with HSN or SAC code suggestions. Use when the user asks to raise, create or make an invoice or bill for a customer, or asks which HSN code or GST rate applies to a product or service."
+description: "Make a one-off GST tax invoice, bill of supply, export or SEZ invoice with GSTkite from details typed in full, with HSN or SAC code suggestions. Use when the user asks to raise or make an invoice for a buyer who isn't saved in Billing, for an export, SEZ, exempt or reverse-charge sale, or asks which HSN code or GST rate applies to a product or service."
 ---
 
 # Make a GST invoice with GSTkite
+
+If the plan includes GSTkite Billing and the customer is saved there, use `make_bill` instead: it fills in saved prices and rates, takes the stock and counts in what the customer owes.
 
 1. Call `get_business_profile`; set one up first if there is none. If the account has more than one business, check with the user which one this is for and use `switch_business` (or pass `business`).
 2. Collect: the buyer's name, GSTIN (or that they're unregistered, with their state), the items (description, HSN or SAC, quantity, unit, price before GST, GST rate), the date, and whether it's an export, SEZ supply or under reverse charge. If the buyer's GSTIN is given, `make_invoice` checks it.
