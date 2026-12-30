@@ -13,6 +13,6 @@ description: "Enter a supplier's bill in GSTkite Billing so it adds stock and co
 6. Call `add_purchase_bill`. The same supplier GSTIN and number can't be entered twice.
 7. Compare the taxable value, tax and total with the supplier's bill, and tell the user about any difference.
 8. Say that the bill now counts in ITC matching and the GSTR-3B draft, and replaces an uploaded register row with the same supplier GSTIN and number. The credit can be claimed only once it shows in GSTR-2B.
-9. To see what's entered, call `list_purchase_bills` with the dates. A bill entered by mistake is deleted on the gstkite.com dashboard, not from here, and then entered again.
+9. To see what's entered, call `list_purchase_bills` with the dates. A bill entered by mistake is deleted on the GSTkite dashboard, not from here, and then entered again.
 
 If a tool says the plan doesn't include this, tell the user what it says and don't look for a way around it.

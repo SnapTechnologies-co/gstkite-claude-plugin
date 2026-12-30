@@ -1,6 +1,6 @@
 # GSTkite
 
-GSTkite by [Snap Technologies](https://snaptechnologies.co) helps Indian businesses with their day-to-day billing and their monthly and yearly GST work. Bills made in GSTkite Billing go into the return drafts by themselves. Businesses that bill elsewhere can use the files they already have: sales and purchase registers exported from their accounting software, and the GSTR-2B downloaded from the GST portal.
+GSTkite by Snap Technologies helps Indian businesses with their day-to-day billing and their monthly and yearly GST work. Bills made in GSTkite Billing go into the return drafts by themselves. Businesses that bill elsewhere can use the files they already have: sales and purchase registers exported from their accounting software, and the GSTR-2B from the GST portal.
 
 ## What it does
 
@@ -27,7 +27,7 @@ GST:
 - Checks customer and supplier GSTINs for typos, and can look up the registered name, status and registration date.
 - Lists the GST due dates for the business.
 
-The plugin adds fourteen skills (make a bill, quotations, payments and dues, purchase bills, stock, billing reports, monthly GST close, ITC reconciliation, make an invoice, check GSTINs, credit and debit notes, e-invoice and e-way bill, annual return, and GST TDS and TCS) and connects to the GSTkite service at gstkite.com, where the work is done. The GSTkite plan decides which of these can be used, and how many bills and new customers a month it covers. The POS screen, payment links and staff logins are on the gstkite.com dashboard.
+The plugin adds fourteen skills (make a bill, quotations, payments and dues, purchase bills, stock, billing reports, monthly GST close, ITC reconciliation, make an invoice, check GSTINs, credit and debit notes, e-invoice and e-way bill, annual return, and GST TDS and TCS) and connects to the hosted GSTkite service, where the work is done. The GSTkite plan decides which of these can be used, and how many bills and new customers a month it covers. The POS screen, payment links and staff logins are on the GSTkite dashboard.
 
 ## What it never does
 
@@ -47,11 +47,11 @@ GSTkite keeps your work in your GSTkite account, and some of its tools change or
 - Deletes one bill, invoice, credit note or debit note for good, only after you type its number again to confirm. Stock that a bill took goes back.
 - Removes a business from your account and deletes its profile, uploads, invoices and all its billing data for good, only after you type its GSTIN again to confirm.
 
-Deleted data can't be brought back. Payments and purchase bills entered by mistake are deleted on the gstkite.com dashboard, not through the plugin. Through the plugin, GSTkite doesn't send emails or messages, charge anyone, move money or change who can use your account. Recording a payment only notes money the business has already received.
+Deleted data can't be brought back. Payments and purchase bills entered by mistake are deleted on the GSTkite dashboard, not through the plugin. Through the plugin, GSTkite doesn't send emails or messages, charge anyone, move money or change who can use your account. Recording a payment only notes money the business has already received.
 
 ## Account and privacy
 
-A GSTkite account is needed. Sign up at [gstkite.com](https://gstkite.com) and sign in when GSTkite first connects. The files and details you share with GSTkite are handled under the [GSTkite privacy policy](https://gstkite.com/privacy) and the [terms of use](https://gstkite.com/terms).
+A GSTkite account is needed. Sign up on the GSTkite website and sign in when GSTkite first connects. The files and details you share with GSTkite are handled under the GSTkite privacy policy and terms of use, which are both on the GSTkite website.
 
 GSTkite is a preparation tool, not tax advice.
 
